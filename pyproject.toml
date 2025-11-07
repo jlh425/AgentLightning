@@ -21,6 +21,9 @@ dependencies = [
   "pydantic>=2.11",
   "openai",
   "rich",
+  "sqlalchemy[asyncio]",
+  "aiosqlite",
+  "tenacity",
   "portpicker",
 ]
 
